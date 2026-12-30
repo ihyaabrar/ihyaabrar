@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.png" width="100%" alt="Ihya' Nashirudin Abrar: Mobile Developer, Web Developer, Data Analysis"/>
+<img src="./assets/hero.png" width="100%" alt="Ihya' Nashirudin Abrar: Web and Mobile Developer, Local-First Tools, Applied ML"/>
 
 <p>
   <a href="https://ihyakpati.gumroad.com"><img src="https://img.shields.io/badge/Gumroad%20Store-111618?style=flat-square&logo=gumroad&logoColor=FF90E8" alt="Gumroad Store"/></a>
