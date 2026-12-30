@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="./assets/hero.png" width="100%" alt="Ihya' Nashirudin Abrar: Local-First Tools, React UI Blocks, and Full-Source Kits"/>
+<img src="./assets/hero.png" width="100%" alt="Ihya' Nashirudin Abrar: Local-First Tools, React UI Blocks, and 3D Asset Kits"/>
 
 <p>
   <a href="https://ihyakpati.gumroad.com"><img src="https://img.shields.io/badge/Gumroad%20Store-111618?style=flat-square&logo=gumroad&logoColor=FF90E8" alt="Gumroad Store"/></a>
   <a href="https://ihyaabrar.itch.io"><img src="https://img.shields.io/badge/itch.io%20Store-FA5C5C?style=flat-square&logo=itch.io&logoColor=white" alt="itch.io Store"/></a>
-  <a href="https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks"><img src="https://img.shields.io/badge/Free%204--Block%20Starter-0F5257?style=flat-square&logoColor=white" alt="Free 4-Block Starter"/></a>
+  <a href="https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks"><img src="https://img.shields.io/badge/Free%20Starters-0F5257?style=flat-square&logoColor=white" alt="Free Starters"/></a>
   <a href="mailto:ihyakpati1144@gmail.com"><img src="https://img.shields.io/badge/Support%20%26%20Licensing-334155?style=flat-square&logo=gmail&logoColor=white" alt="Support and Licensing"/></a>
 </p>
 
-**Offline-first web tools, React UI blocks, and full-source kits.**
+**Offline-first web tools, React UI blocks, and modular 3D asset packs.**
 
 One-time payment. Zero monthly subscriptions. Test every product live in your browser before buying.
 
@@ -23,6 +23,15 @@ One-time payment. Zero monthly subscriptions. Test every product live in your br
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://blockhaus-3d-demo.netlify.app"><img src="./assets/products/blockhaus3d.png" width="100%" alt="Blockhaus 3D: 60 Modular Indie Office and Dev Studio Assets"/></a>
+
+**Blockhaus 3D** &nbsp; <sub>`$0+` / `$9` / `$19`</sub><br/>
+60 modular architectural office and dev studio PBR models (`.glb` + `.obj` + `.mtl`) built in pure Rust (`kitforge-rs`), with a 52-piece 6m x 6m studio diorama.<br/>
+<sub>[Live 3D Demo](https://blockhaus-3d-demo.netlify.app) &middot; [Free 12-Asset Repo](https://github.com/ihyaabrar/blockhaus-3d-starter) &middot; [Gumroad](https://ihyakpati.gumroad.com/l/blockhaus-3d-modular-office-pack) &middot; [itch.io](https://ihyaabrar.itch.io/blockhaus-3d-60-modular-office-assets)</sub>
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://pressframe-ui-demo.netlify.app"><img src="./assets/products/pressframe.png" width="100%" alt="Pressframe: 14 Crafted React + TypeScript SaaS UI Blocks"/></a>
 
 **Pressframe** &nbsp; <sub>`$29` / `$59`</sub><br/>
@@ -30,6 +39,8 @@ One-time payment. Zero monthly subscriptions. Test every product live in your br
 <sub>[Live Demo](https://pressframe-ui-demo.netlify.app) &middot; [Free Starter ($0+)](https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks) &middot; [Gumroad ($29)](https://ihyakpati.gumroad.com/l/pressframe-react-saas-ui-blocks) &middot; [itch.io ($29)](https://ihyaabrar.itch.io/pressframe-14-react-saas-blocks)</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://billbook-ledger-demo.netlify.app"><img src="./assets/products/billbook.png" width="100%" alt="Billbook: Offline Freelancer Invoice, Quote and P&L Studio"/></a>
@@ -39,8 +50,6 @@ Offline invoicing, quote-to-invoice conversion, expense logs, and cash-basis P&a
 <sub>[Live Demo](https://billbook-ledger-demo.netlify.app) &middot; [Gumroad ($19)](https://ihyakpati.gumroad.com/l/billbook-offline-freelancer-invoice-pnl) &middot; [itch.io ($19)](https://ihyaabrar.itch.io/billbook-offline-invoice-pnl)</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://denahin.vercel.app"><img src="./assets/products/archy.png" width="100%" alt="Archy / Denahin: 2D Floor Plan to 3D Walkthrough Studio"/></a>
@@ -50,6 +59,8 @@ Draw 2D floor plans in the browser and explore interactive 3D walkthroughs, room
 <sub>[Live Demo](https://denahin.vercel.app) &middot; [Gumroad ($49)](https://ihyakpati.gumroad.com/l/archy-2d-3d-floorplan-nextjs-threejs) &middot; [itch.io ($49)](https://ihyaabrar.itch.io/archy-2d-3d-floor-plan-studio)</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://certgen-studio-demo.netlify.app"><img src="./assets/products/certgen.png" width="100%" alt="CertGen v2: Local-First Bulk Certificate Studio"/></a>
@@ -59,8 +70,6 @@ Import CSV rosters onto certificate templates, preview every row, and batch-expo
 <sub>[Live Demo](https://certgen-studio-demo.netlify.app) &middot; [Gumroad ($19)](https://ihyakpati.gumroad.com/l/certgen-bulk-certificate-studio) &middot; [itch.io ($19)](https://ihyaabrar.itch.io/certgen-v2-bulk-certificate-studio)</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://superpdf-batch-demo.netlify.app"><img src="./assets/products/superpdf.png" width="100%" alt="SuperPDF v2: Local-First Bulk Folder PDF Merger"/></a>
@@ -70,25 +79,15 @@ Merge, reorder, and organize entire folders of PDFs inside the browser with `pdf
 <sub>[Live Demo](https://superpdf-batch-demo.netlify.app) &middot; [Gumroad ($15)](https://ihyakpati.gumroad.com/l/superpdf-bulk-folder-pdf-merger) &middot; [itch.io ($15)](https://ihyaabrar.itch.io/superpdf-v2-bulk-pdf-merger)</sub>
 
 </td>
-<td width="50%" valign="top">
-
-<br/>
-
-#### Bundles, Free Starter &amp; Launch Offer
-
-Save when pairing tools together, or start free with 4 unlocked React + TS blocks:
-
-- **[Offline Utility Bundle ($25)](https://ihyakpati.gumroad.com/l/offline-utility-bundle-certgen-superpdf)**<br/><sub>CertGen v2 + SuperPDF v2 (save `$9`)</sub>
-- **[Indie Builder Bundle ($39)](https://ihyakpati.gumroad.com/l/indie-builder-bundle-billbook-pressframe)**<br/><sub>Billbook + Pressframe Developer License (save `$9`)</sub>
-- **Pressframe Free Starter (`$0+`)**<br/><sub>[Gumroad](https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks) &middot; [itch.io](https://ihyaabrar.itch.io/pressframe-free-4-react-blocks)</sub>
-
-**Launch code:** `LAUNCH30` takes **30% off** all Gumroad listings for the first 20 buyers.
-
-<sub>[Browse Gumroad](https://ihyakpati.gumroad.com) &middot; [Browse itch.io](https://ihyaabrar.itch.io)</sub>
-
-</td>
 </tr>
 </table>
+
+#### Bundles, Free Starters &amp; Launch Offer
+
+- **[Offline Utility Bundle ($25)](https://ihyakpati.gumroad.com/l/offline-utility-bundle-certgen-superpdf):** CertGen v2 + SuperPDF v2 (save `$9`).
+- **[Indie Builder Bundle ($39)](https://ihyakpati.gumroad.com/l/indie-builder-bundle-billbook-pressframe):** Billbook + Pressframe Developer License (save `$9`).
+- **Free Starters (`$0+`):** [Pressframe 4-Block Starter](https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks) &middot; [Blockhaus 3D 12-Asset Repo](https://github.com/ihyaabrar/blockhaus-3d-starter).
+- **Launch code:** `LAUNCH30` takes **30% off** all Gumroad listings for early buyers.
 
 ---
 
@@ -96,6 +95,7 @@ Save when pairing tools together, or start free with 4 unlocked React + TS block
 
 | Product | Best For | Live Demo | One-Time Buy |
 | :--- | :--- | :--- | :--- |
+| **Blockhaus 3D** | 60 modular office/studio GLB + OBJ assets (Rust) | [Demo](https://blockhaus-3d-demo.netlify.app) | [Gumroad](https://ihyakpati.gumroad.com/l/blockhaus-3d-modular-office-pack) / [itch.io](https://ihyaabrar.itch.io/blockhaus-3d-60-modular-office-assets) |
 | **Pressframe** | React + TS SaaS UI blocks with WCAG tokens | [Demo](https://pressframe-ui-demo.netlify.app) | [Gumroad](https://ihyakpati.gumroad.com/l/pressframe-react-saas-ui-blocks) / [itch.io](https://ihyaabrar.itch.io/pressframe-14-react-saas-blocks) |
 | **Billbook** | Freelancer invoices, quotes & P&L tracking | [Demo](https://billbook-ledger-demo.netlify.app) | [Gumroad](https://ihyakpati.gumroad.com/l/billbook-offline-freelancer-invoice-pnl) / [itch.io](https://ihyaabrar.itch.io/billbook-offline-invoice-pnl) |
 | **Archy / Denahin** | Interactive 2D-to-3D floor plan source kit | [Demo](https://denahin.vercel.app) | [Gumroad](https://ihyakpati.gumroad.com/l/archy-2d-3d-floorplan-nextjs-threejs) / [itch.io](https://ihyaabrar.itch.io/archy-2d-3d-floor-plan-studio) |
@@ -107,7 +107,7 @@ Save when pairing tools together, or start free with 4 unlocked React + TS block
 ### Licensing & Support
 
 - **100% browser-local privacy:** All files, CSV rosters, PDFs, invoices, and floor plans stay on your device with zero server uploads.
-- **Simple tiers:** Standard / Developer licenses cover personal or ready-to-use workflows; Commercial / Agency licenses unlock full source code and client work rights.
+- **Simple tiers:** Standard / Indie / Developer licenses cover ready-to-use workflows; Commercial / Agency / Studio licenses unlock full source code and client work rights.
 - **Direct support & custom licensing:** Email [ihyakpati1144@gmail.com](mailto:ihyakpati1144@gmail.com).
 
 ---
