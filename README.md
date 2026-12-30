@@ -117,5 +117,6 @@ Save when pairing tools together, or start free with 4 unlocked React + TS block
 <a href="https://ihyakpati.gumroad.com"><img src="https://img.shields.io/badge/Gumroad%20Store-111618?style=for-the-badge&logo=gumroad&logoColor=FF90E8" alt="Gumroad Store"/></a>
 <a href="https://ihyaabrar.itch.io"><img src="https://img.shields.io/badge/itch.io%20Store-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io Store"/></a>
 <a href="mailto:ihyakpati1144@gmail.com"><img src="https://img.shields.io/badge/Email%20Support-334155?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email Support"/></a>
+<a href="https://saweria.co/ihyaabrar"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FF6B35?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=0D1117" alt="Saweria"/></a>
 
 </div>
