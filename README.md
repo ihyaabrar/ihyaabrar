@@ -1,28 +1,23 @@
 <div align="center">
 
-<img src="./assets/hero.png" width="100%" alt="Ihya' Nashirudin Abrar: Web and Mobile Developer, Local-First Tools, Applied ML"/>
+<img src="./assets/hero.png" width="100%" alt="Ihya' Nashirudin Abrar: Local-First Tools, React UI Blocks, and Full-Source Kits"/>
 
 <p>
   <a href="https://ihyakpati.gumroad.com"><img src="https://img.shields.io/badge/Gumroad%20Store-111618?style=flat-square&logo=gumroad&logoColor=FF90E8" alt="Gumroad Store"/></a>
-  <a href="https://portfolio-lac-two-c48r69wvj1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F5257?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/ihya-nashirudin-abrar-9978a6243"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://orcid.org/0009-0004-3993-3585"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/></a>
-  <a href="mailto:ihyakpati1144@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/ihyaabrar?tab=followers"><img src="https://img.shields.io/github/followers/ihyaabrar?style=flat-square&logo=github&label=followers&color=30363D&labelColor=0D1117" alt="Followers"/></a>
-  <img src="https://komarev.com/ghpvc/?username=ihyaabrar&style=flat-square&color=30363D&label=views" alt="Profile views"/>
+  <a href="https://ihyaabrar.itch.io"><img src="https://img.shields.io/badge/itch.io%20Store-FA5C5C?style=flat-square&logo=itch.io&logoColor=white" alt="itch.io Store"/></a>
+  <a href="https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks"><img src="https://img.shields.io/badge/Free%204--Block%20Starter-0F5257?style=flat-square&logoColor=white" alt="Free 4-Block Starter"/></a>
+  <a href="mailto:ihyakpati1144@gmail.com"><img src="https://img.shields.io/badge/Support%20%26%20Licensing-334155?style=flat-square&logo=gmail&logoColor=white" alt="Support and Licensing"/></a>
 </p>
 
-**I build small, useful products, and I measure whether they actually work.**
+**Offline-first web tools, React UI blocks, and full-source kits.**
 
-Local-first tools, web and mobile apps, browser extensions, and reproducible ML research.
+One-time payment. Zero monthly subscriptions. Test every product live in your browser before buying.
 
 </div>
 
 ---
 
-### Local-First Products & Live Demos
-
-Privacy-first tools and starter kits with zero monthly subscriptions. Every product includes a public interactive demo you can test before downloading.
+### Products & Live Demos
 
 <table>
 <tr>
@@ -32,7 +27,7 @@ Privacy-first tools and starter kits with zero monthly subscriptions. Every prod
 
 **Pressframe** &nbsp; <sub>`$29` / `$59`</sub><br/>
 14 zero-Tailwind React 18 + TypeScript SaaS UI blocks with working UI states, Page Composer, and live WCAG 2.x contrast Token Studio.<br/>
-<sub>[Live Demo](https://pressframe-ui-demo.netlify.app) &middot; [Free 4-Block Starter ($0+)](https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks) &middot; [Full Kit ($29)](https://ihyakpati.gumroad.com/l/pressframe-react-saas-ui-blocks)</sub>
+<sub>[Live Demo](https://pressframe-ui-demo.netlify.app) &middot; [Free Starter ($0+)](https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks) &middot; [Gumroad ($29)](https://ihyakpati.gumroad.com/l/pressframe-react-saas-ui-blocks) &middot; [itch.io ($29)](https://ihyaabrar.itch.io/pressframe-14-react-saas-blocks)</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -41,7 +36,7 @@ Privacy-first tools and starter kits with zero monthly subscriptions. Every prod
 
 **Billbook** &nbsp; <sub>`$19` / `$39`</sub><br/>
 Offline invoicing, quote-to-invoice conversion, expense logs, and cash-basis P&amp;L tax reserve summaries with local vector A4 PDF exports.<br/>
-<sub>[Live Demo](https://billbook-ledger-demo.netlify.app) &middot; [Gumroad ($19)](https://ihyakpati.gumroad.com/l/billbook-offline-freelancer-invoice-pnl)</sub>
+<sub>[Live Demo](https://billbook-ledger-demo.netlify.app) &middot; [Gumroad ($19)](https://ihyakpati.gumroad.com/l/billbook-offline-freelancer-invoice-pnl) &middot; [itch.io ($19)](https://ihyaabrar.itch.io/billbook-offline-invoice-pnl)</sub>
 
 </td>
 </tr>
@@ -52,7 +47,7 @@ Offline invoicing, quote-to-invoice conversion, expense logs, and cash-basis P&a
 
 **Archy / Denahin** &nbsp; <sub>`$49` / `$79`</sub><br/>
 Draw 2D floor plans in the browser and explore interactive 3D walkthroughs, room tours, elevations, and volume math (`Next.js 16 + Three.js`).<br/>
-<sub>[Live Demo](https://denahin.vercel.app) &middot; [Gumroad ($49)](https://ihyakpati.gumroad.com/l/archy-2d-3d-floorplan-nextjs-threejs)</sub>
+<sub>[Live Demo](https://denahin.vercel.app) &middot; [Gumroad ($49)](https://ihyakpati.gumroad.com/l/archy-2d-3d-floorplan-nextjs-threejs) &middot; [itch.io ($49)](https://ihyaabrar.itch.io/archy-2d-3d-floor-plan-studio)</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -61,7 +56,7 @@ Draw 2D floor plans in the browser and explore interactive 3D walkthroughs, room
 
 **CertGen v2** &nbsp; <sub>`$19` / `$39`</sub><br/>
 Import CSV rosters onto certificate templates, preview every row, and batch-export PDFs or ZIPs locally with zero uploads.<br/>
-<sub>[Live Demo](https://certgen-studio-demo.netlify.app) &middot; [Gumroad ($19)](https://ihyakpati.gumroad.com/l/certgen-bulk-certificate-studio)</sub>
+<sub>[Live Demo](https://certgen-studio-demo.netlify.app) &middot; [Gumroad ($19)](https://ihyakpati.gumroad.com/l/certgen-bulk-certificate-studio) &middot; [itch.io ($19)](https://ihyaabrar.itch.io/certgen-v2-bulk-certificate-studio)</sub>
 
 </td>
 </tr>
@@ -72,79 +67,24 @@ Import CSV rosters onto certificate templates, preview every row, and batch-expo
 
 **SuperPDF v2** &nbsp; <sub>`$15` / `$35`</sub><br/>
 Merge, reorder, and organize entire folders of PDFs inside the browser with `pdf-lib` and `JSZip`. Commercial kit adds a Python batch CLI.<br/>
-<sub>[Live Demo](https://superpdf-batch-demo.netlify.app) &middot; [Gumroad ($15)](https://ihyakpati.gumroad.com/l/superpdf-bulk-folder-pdf-merger)</sub>
+<sub>[Live Demo](https://superpdf-batch-demo.netlify.app) &middot; [Gumroad ($15)](https://ihyakpati.gumroad.com/l/superpdf-bulk-folder-pdf-merger) &middot; [itch.io ($15)](https://ihyaabrar.itch.io/superpdf-v2-bulk-pdf-merger)</sub>
 
 </td>
 <td width="50%" valign="top">
 
 <br/>
 
-#### Bundles &amp; Launch Offer
+#### Bundles, Free Starter &amp; Launch Offer
 
 Save when pairing tools together, or start free with 4 unlocked React + TS blocks:
 
-- **[Offline Utility Bundle ($25)](https://ihyakpati.gumroad.com/l/offline-utility-bundle-certgen-superpdf)**<br/><sub>CertGen v2 + SuperPDF v2 (save `$9` vs buying separately)</sub>
+- **[Offline Utility Bundle ($25)](https://ihyakpati.gumroad.com/l/offline-utility-bundle-certgen-superpdf)**<br/><sub>CertGen v2 + SuperPDF v2 (save `$9`)</sub>
 - **[Indie Builder Bundle ($39)](https://ihyakpati.gumroad.com/l/indie-builder-bundle-billbook-pressframe)**<br/><sub>Billbook + Pressframe Developer License (save `$9`)</sub>
-- **[Pressframe Free Starter ($0+)](https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks)**<br/><sub>4 standalone React 18 + TS blocks + CSS token layers</sub>
+- **Pressframe Free Starter (`$0+`)**<br/><sub>[Gumroad](https://ihyakpati.gumroad.com/l/pressframe-free-4-react-blocks) &middot; [itch.io](https://ihyaabrar.itch.io/pressframe-free-4-react-blocks)</sub>
 
-**Launch code:** `LAUNCH30` takes **30% off** across all paid listings for the first 20 buyers.
+**Launch code:** `LAUNCH30` takes **30% off** all Gumroad listings for the first 20 buyers.
 
-<sub>[Browse full storefront on Gumroad](https://ihyakpati.gumroad.com)</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-### Selected Open-Source &amp; Research
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Gerai BKMT](https://github.com/ihyaabrar/Gerai_BKMT)**<br/>
-Point of sale, inventory, and profit sharing for PD BKMT Kubu Raya, with a public storefront.<br/>
-<sub>`Next.js 14` `Prisma` `Tailwind` &middot; [Live site](https://gerai-bkmt.vercel.app)</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[MediCode](https://github.com/ihyaabrar/MediCode)**<br/>
-Browser extension that looks up ICD-10 / ICD-9 codes and estimates INA-CBG tariffs while you work.<br/>
-<sub>`React` `TypeScript` `Dexie`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[portyard-3d](https://github.com/ihyaabrar/portyard-3d)**<br/>
-Real-time 3D port and warehouse logistics simulation running in the browser via WebAssembly.<br/>
-<sub>`Rust` `Bevy` `WASM`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[meetopia](https://github.com/ihyaabrar/meetopia)**<br/>
-2D virtual office in the browser with spatial audio by distance, screen sharing, shared notes, and avatars.<br/>
-<sub>`TypeScript` `WebRTC` `Canvas`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Desktop AI Companion](https://github.com/ihyaabrar/Desktop-AI-Companion)**<br/>
-Local-first desktop companion that keeps context, reads your screen, and responds by voice.<br/>
-<sub>`Tauri 2` `React` `TypeScript`</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[LLM vs manual preprocessing](https://github.com/ihyaabrar/llm-vs-manual-preprocessing)**<br/>
-Supplementary notebooks for a medical-claims classification study recomputed from frozen inputs.<br/>
-<sub>`Jupyter` `scikit-learn` `SHAP`</sub>
+<sub>[Browse Gumroad](https://ihyakpati.gumroad.com) &middot; [Browse itch.io](https://ihyaabrar.itch.io)</sub>
 
 </td>
 </tr>
@@ -152,70 +92,30 @@ Supplementary notebooks for a medical-claims classification study recomputed fro
 
 ---
 
-### Currently Working On
+### Quick Pick Guide
 
-- **Shipping** production point-of-sale software used daily by a real organization.
-- **Researching** safety-gated checkpoint selection for medical language models (preregistered, code private until publication).
-- **Building** local-first utilities, browser extensions, and focused developer kits.
-- **Open to** collaboration on health-tech, data analysis, and applied AI.
-
-<div align="center">
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,rust,python,fastapi,prisma,docker,git&perline=12" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Rust, Python, FastAPI, Prisma, Docker, Git"/>
-
-</div>
+| Product | Best For | Live Demo | One-Time Buy |
+| :--- | :--- | :--- | :--- |
+| **Pressframe** | React + TS SaaS UI blocks with WCAG tokens | [Demo](https://pressframe-ui-demo.netlify.app) | [Gumroad](https://ihyakpati.gumroad.com/l/pressframe-react-saas-ui-blocks) / [itch.io](https://ihyaabrar.itch.io/pressframe-14-react-saas-blocks) |
+| **Billbook** | Freelancer invoices, quotes & P&L tracking | [Demo](https://billbook-ledger-demo.netlify.app) | [Gumroad](https://ihyakpati.gumroad.com/l/billbook-offline-freelancer-invoice-pnl) / [itch.io](https://ihyaabrar.itch.io/billbook-offline-invoice-pnl) |
+| **Archy / Denahin** | Interactive 2D-to-3D floor plan source kit | [Demo](https://denahin.vercel.app) | [Gumroad](https://ihyakpati.gumroad.com/l/archy-2d-3d-floorplan-nextjs-threejs) / [itch.io](https://ihyaabrar.itch.io/archy-2d-3d-floor-plan-studio) |
+| **CertGen v2** | CSV-to-PDF bulk certificate generation | [Demo](https://certgen-studio-demo.netlify.app) | [Gumroad](https://ihyakpati.gumroad.com/l/certgen-bulk-certificate-studio) / [itch.io](https://ihyaabrar.itch.io/certgen-v2-bulk-certificate-studio) |
+| **SuperPDF v2** | Bulk folder PDF merging & organization | [Demo](https://superpdf-batch-demo.netlify.app) | [Gumroad](https://ihyakpati.gumroad.com/l/superpdf-bulk-folder-pdf-merger) / [itch.io](https://ihyaabrar.itch.io/superpdf-v2-bulk-pdf-merger) |
 
 ---
 
-### GitHub Activity
+### Licensing & Support
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg"/>
-  <img src="./assets/overview.light.svg" width="49%" alt="GitHub overview: repositories, followers, following and total stars"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg"/>
-  <img src="./assets/languages.light.svg" width="49%" alt="Top languages by repository"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg"/>
-  <img src="./assets/github-snake.svg" width="100%" alt="Snake eating the contribution graph"/>
-</picture>
-
-</div>
-
-<details>
-<summary><b>More: recent activity and the contribution year in 3D</b></summary>
-<br/>
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg"/>
-  <img src="./assets/contributions.light.svg" width="100%" alt="Recently pushed repositories"/>
-</picture>
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Contribution calendar rendered in 3D"/>
-
-</div>
-</details>
-
-<sub>Charts are generated inside this repository by a scheduled GitHub Action straight from the GitHub API.</sub>
+- **100% browser-local privacy:** All files, CSV rosters, PDFs, invoices, and floor plans stay on your device with zero server uploads.
+- **Simple tiers:** Standard / Developer licenses cover personal or ready-to-use workflows; Commercial / Agency licenses unlock full source code and client work rights.
+- **Direct support & custom licensing:** Email [ihyakpati1144@gmail.com](mailto:ihyakpati1144@gmail.com).
 
 ---
 
 <div align="center">
-
-**Small progress is still progress.**
 
 <a href="https://ihyakpati.gumroad.com"><img src="https://img.shields.io/badge/Gumroad%20Store-111618?style=for-the-badge&logo=gumroad&logoColor=FF90E8" alt="Gumroad Store"/></a>
-<a href="https://portfolio-lac-two-c48r69wvj1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F5257?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:ihyakpati1144@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/></a>
-<a href="https://linkedin.com/in/ihya-nashirudin-abrar-9978a6243"><img src="https://img.shields.io/badge/Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/></a>
-<a href="https://saweria.co/ihyaabrar"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FF6B35?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=0D1117" alt="Saweria"/></a>
+<a href="https://ihyaabrar.itch.io"><img src="https://img.shields.io/badge/itch.io%20Store-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io Store"/></a>
+<a href="mailto:ihyakpati1144@gmail.com"><img src="https://img.shields.io/badge/Email%20Support-334155?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email Support"/></a>
 
 </div>
