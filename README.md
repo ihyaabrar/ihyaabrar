@@ -23,6 +23,26 @@ Test every project live in your browser. Full packs, source kits, and licenses a
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://sunside-cafe-demo.netlify.app"><img src="./assets/products/sunsidecafe.png" width="100%" alt="SUNSIDE CAFE: 90 Cozy Stylized Bakery and Coffee Shop 3D Assets"/></a>
+
+**SUNSIDE CAFE**<br/>
+90 cozy stylized bakery &amp; coffee shop 3D assets (23,816 tris, 24 hand-painted pastel PNG textures) with branching sakura tree, espresso bar, Vespa delivery scooter, falling 3D petals &amp; Godot 4 toon shader, built in pure Rust (`cafe_forge_rs`).<br/>
+<sub>[Live 3D Showroom](https://sunside-cafe-demo.netlify.app) &middot; [Free 12-Asset Repo](https://github.com/ihyaabrar/sunside-cafe-starter) &middot; [Gumroad](https://ihyaabrar.gumroad.com/l/sunside-cafe-90-cozy-bakery-assets) &middot; [itch.io](https://ihyaabrar.itch.io/sunside-cafe-90-cozy-bakery-assets)</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://nightshift-psx-vol2-demo.netlify.app"><img src="./assets/products/nightshiftvol2.png" width="100%" alt="NIGHTSHIFT PSX Vol. 2: 84 Retro Gas Station and Mart 3D Assets"/></a>
+
+**NIGHTSHIFT PSX Vol. 2: Midnight Service**<br/>
+84 retro PS1 gas station &amp; convenience store 3D assets (9,992 tris, 24 procedural PNG textures) with 1994 sedan, dual-hose fuel pumps, triple-door cooler, CRT/VHS shaders &amp; rain streaks, built in pure Rust (`psxforge2-rs`).<br/>
+<sub>[Live 3D Showroom](https://nightshift-psx-vol2-demo.netlify.app) &middot; [Free 16-Asset Repo](https://github.com/ihyaabrar/nightshift-psx-vol2-starter) &middot; [Gumroad](https://ihyaabrar.gumroad.com/l/nightshift-psx-vol2-84-gas-station-assets) &middot; [itch.io](https://ihyaabrar.itch.io/nightshift-psx-vol2-84-gas-station-assets)</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://nightshift-psx-demo.netlify.app"><img src="./assets/products/nightshiftpsx.png" width="100%" alt="NIGHTSHIFT PSX: 60 Modular PS1 Retro Horror 3D Assets and Shaders"/></a>
 
 **NIGHTSHIFT PSX**<br/>
@@ -95,6 +115,8 @@ Merge, reorder, and organize entire folders of PDFs inside the browser with `pdf
 #### Free Starters &amp; Store Bundles
 
 - **Open Free Starters:**
+  - [SUNSIDE CAFE 12-Asset Repo](https://github.com/ihyaabrar/sunside-cafe-starter)
+  - [NIGHTSHIFT PSX Vol. 2 16-Asset Repo](https://github.com/ihyaabrar/nightshift-psx-vol2-starter)
   - [NIGHTSHIFT PSX 12-Asset Repo](https://github.com/ihyaabrar/nightshift-psx-starter)
   - [Blockhaus 3D 12-Asset Repo](https://github.com/ihyaabrar/blockhaus-3d-starter)
   - [Pressframe 4-Block Starter](https://ihyaabrar.gumroad.com/l/pressframe-free-4-react-blocks)
@@ -113,6 +135,8 @@ Merge, reorder, and organize entire folders of PDFs inside the browser with `pdf
 
 | Project | Focus | Live Demo | Store |
 | :--- | :--- | :--- | :--- |
+| **SUNSIDE CAFE** | 90 cozy bakery &amp; sakura 3D assets + Godot 4 toon shader | [Demo](https://sunside-cafe-demo.netlify.app) | [Gumroad](https://ihyaabrar.gumroad.com/l/sunside-cafe-90-cozy-bakery-assets) / [itch.io](https://ihyaabrar.itch.io/sunside-cafe-90-cozy-bakery-assets) |
+| **NIGHTSHIFT PSX Vol. 2** | 84 PS1 gas station &amp; mart 3D assets + shaders | [Demo](https://nightshift-psx-vol2-demo.netlify.app) | [Gumroad](https://ihyaabrar.gumroad.com/l/nightshift-psx-vol2-84-gas-station-assets) / [itch.io](https://ihyaabrar.itch.io/nightshift-psx-vol2-84-gas-station-assets) |
 | **NIGHTSHIFT PSX** | 60 PS1 horror 3D assets + Godot 4/Unity/Three.js shaders | [Demo](https://nightshift-psx-demo.netlify.app) | [Gumroad](https://ihyaabrar.gumroad.com/l/nightshift-psx-modular-horror-pack) / [itch.io](https://ihyaabrar.itch.io/nightshift-psx-60-modular-horror-assets) |
 | **Blockhaus 3D** | 60 modular office/studio GLB + OBJ assets (Rust) | [Demo](https://blockhaus-3d-demo.netlify.app) | [Gumroad](https://ihyaabrar.gumroad.com/l/blockhaus-3d-modular-office-pack) / [itch.io](https://ihyaabrar.itch.io/blockhaus-3d-60-modular-office-assets) |
 | **Pressframe** | React + TS SaaS UI blocks with WCAG tokens | [Demo](https://pressframe-ui-demo.netlify.app) | [Gumroad](https://ihyaabrar.gumroad.com/l/pressframe-react-saas-ui-blocks) / [itch.io](https://ihyaabrar.itch.io/pressframe-14-react-saas-blocks) |
